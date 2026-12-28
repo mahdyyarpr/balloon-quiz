@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI VIDEO | سازنده ویدئو با هوش مصنوعی</title>
+<style>
+:root{color-scheme:dark;--bg:#090d18;--panel:#111a2b;--line:#253550;--muted:#9aabc4;--text:#f4f7ff;--a:#7c5cff;--b:#21c6bd}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1d2450 0,transparent 42%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+main{width:min(980px,94%);margin:34px auto 70px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:26px}.logo{font-size:25px;font-weight:900;letter-spacing:1px}.logo span{color:#9c89ff}.tag{border:1px solid var(--line);border-radius:30px;padding:5px 13px;color:var(--muted);font-size:12px}
+h1{font-size:clamp(25px,5vw,42px);line-height:1.4;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 25px}.layout{display:grid;grid-template-columns:1.25fr .75fr;gap:18px}.panel{background:linear-gradient(145deg,#141f33,#0e1727);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 15px 50px #0004}.panel h2{font-size:17px;margin:0 0 15px}.field{margin-bottom:16px}label{display:block;font-size:13px;color:#c7d3e8;margin-bottom:7px}textarea,select,input{width:100%;border:1px solid #30415e;background:#0a1220;color:var(--text);border-radius:12px;padding:12px;font:inherit;outline:none}textarea{min-height:220px;resize:vertical}textarea:focus,select:focus{border-color:var(--a)}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btn{width:100%;border:0;border-radius:13px;padding:13px 16px;font: bold 15px Tahoma;cursor:pointer;color:white;background:linear-gradient(100deg,var(--a),#4a8dff);margin-top:5px}.btn:active{transform:scale(.99)}.note{font-size:12px;color:var(--muted);margin-top:13px}.preview{min-height:220px;border:1px dashed #405274;border-radius:16px;background:radial-gradient(circle at 50% 40%,#29365c,#0b1423 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;color:var(--muted)}.play{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#7860ff33;border:1px solid #9585ff;color:#c7beff;font-size:25px;margin-bottom:10px}.status{display:none;margin-top:14px;padding:12px;border:1px solid #8a6c34;background:#392c19;color:#ffe0a0;border-radius:12px;font-size:13px}.status.show{display:block}.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.chip{font-size:11px;padding:4px 9px;border-radius:20px;background:#1a2940;color:#b9c9e2}.footer{text-align:center;color:#71829d;font-size:11px;margin-top:24px}
+@media(max-width:720px){.layout{grid-template-columns:1fr}.panel{padding:16px}.top{margin-bottom:18px}.grid2{gap:9px}}
+</style>
+</head>
+<body><main>
+<header class="top"><div class="logo">AI <span>VIDEO</span></div><div class="tag">استودیوی ساخت ویدئو از متن</div></header>
+<h1>داستانت رو به ویدئو تبدیل کن 🎬</h1><p class="sub">متن داستانت رو وارد کن، سبک ویدئو و صدا رو انتخاب کن و تنظیمات پروژه رو آماده کن.</p>
+<div class="layout">
+<section class="panel">
+<h2>۱. متن داستان</h2>
+<div class="field"><label for="story">متن فارسی داستان</label><textarea id="story" placeholder="داستانت را اینجا بنویس یا جای‌گذاری کن..."></textarea></div>
+<div class="grid2">
+<div class="field"><label for="style">سبک تصویر</label><select id="style"><option>انیمه سینمایی</option><option>انیمیشن دوبعدی</option><option>سه‌بعدی</option><option>واقع‌گرایانه</option><option>گرافیکی</option></select></div>
+<div class="field"><label for="duration">مدت ویدئو</label><select id="duration"><option>۳۰ ثانیه</option><option>۱ دقیقه</option><option selected>۳ دقیقه</option><option>۵ دقیقه</option><option>۱۰ دقیقه</option></select></div>
+<div class="field"><label for="voice">گوینده</label><select id="voice"><option>صدای فارسی مرد</option><option>صدای فارسی زن</option><option>بدون صدا</option></select></div>
+<div class="field"><label for="ratio">ابعاد تصویر</label><select id="ratio"><option>عمودی ۹:۱۶</option><option>افقی ۱۶:۹</option><option>مربعی ۱:۱</option></select></div>
+</div>
+<div class="field"><label for="subs">زیرنویس</label><select id="subs"><option>خاموش</option><option>فارسی</option><option>انگلیسی</option></select></div>
+<button class="btn" id="make">آماده‌سازی پروژه</button>
+<p class="note">این نسخه، رابط و تنظیمات پروژه را آماده می‌کند. ساخت ویدئوی واقعی و خروجی MP4 هنوز به اتصال سرویس تولید ویدئو و گویندگی نیاز دارد.</p>
+</section>
+<aside class="panel">
+<h2>۲. پیش‌نمایش پروژه</h2>
+<div class="preview"><div class="play">▶</div><strong>پیش‌نمایش ویدئو</strong><span>پس از اتصال موتور ویدئوساز، پیش‌نمایش اینجا نمایش داده می‌شود.</span></div>
+<div class="chips"><span class="chip">متن فارسی</span><span class="chip">چند سبک تصویری</span><span class="chip">گویندگی</span><span class="chip">زیرنویس</span></div>
+<div id="status" class="status" role="status"></div>
+<h2 style="margin-top:22px">تنظیمات انتخاب‌شده</h2>
+<p class="note" id="summary">هنوز پروژه‌ای آماده نشده است.</p>
+</aside>
+</div>
+<p class="footer">AI VIDEO · نسخه‌ی اولیه‌ی رابط کاربری</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+$('make').addEventListener('click',()=>{
+ const story=$('story').value.trim();
+ if(!story){$('status').textContent='اول متن داستانت را وارد کن.';$('status').classList.add('show');return}
+ $('summary').textContent='سبک: '+$('style').value+' · مدت: '+$('duration').value+' · صدا: '+$('voice').value+' · تصویر: '+$('ratio').value+' · زیرنویس: '+$('subs').value+' · تعداد نویسه‌های داستان: '+story.length;
+ $('status').textContent='تنظیمات پروژه آماده شد؛ اما برای تولید ویدئوی واقعی و دریافت MP4 باید سرویس تولید ویدئو به سایت متصل شود. این دکمه هنوز ویدئو تولید نمی‌کند.';
+ $('status').classList.add('show');
+});
+</script></body></html>
